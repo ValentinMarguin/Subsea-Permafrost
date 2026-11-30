@@ -69,4 +69,4 @@ This repository is distributed under the [Apache License 2.0](LICENSE). The orig
 
 Valentin Marguin — Polytechnique Montréal, Canada.
 
-For questions regarding the model, scripts or simulation outputs, please contact the author or open an issue in this repository.
+For questions regarding the model, scripts or simulation outputs, please contact the author.
