@@ -52,7 +52,7 @@ The reconstruction script `Files.m` is provided in each folder. Run it from the 
 
 ## Code availability and scope
 
-The numerical framework was developed from the MATLAB finite-element codes accompanying Simpson (2017). The MATLAB scripts shared here include study-specific parameterisations and selected post-processing routines, together with numerical simulation outputs. The complete numerical solver is not included in this repository and is available from the corresponding author upon reasonable request.
+The numerical framework was developed from the MATLAB finite-element codes accompanying Simpson (2017) (see references). The MATLAB scripts shared here include study-specific parameterisations and some post-processing procedures, together with numerical simulation outputs. The complete numerical solver is not included in this repository and is available from the corresponding author upon reasonable request.
 
 ## References
 
